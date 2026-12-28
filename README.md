@@ -1,4 +1,5 @@
 # AutoPlay — Android 自动化引擎与纯 Rust 原生 IDE
+# AutoPlay技术交流QQ群:585313113
 
 **AutoPlay** 是一套集 **纯 Rust GPU 原生桌面 IDE（`AutoPlayIde`）** 与 **免 Root / 免无障碍四架构 Android 自动化运行引擎（`Android`）** 于一体的开源自动化开发平台。
 
