@@ -1,0 +1,6 @@
+{
+  "name": "SpotifyMirror",
+  "language": "lua",
+  "entry": "脚本/main.lua",
+  "version": "1.0.0"
+}
