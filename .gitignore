@@ -1,0 +1,29 @@
+# ===== 顶层构建与分发输出 =====
+dist/
+.deps-cache/
+
+# ===== Android 端编译缓存与第三方依赖 =====
+Android/build/
+Android/dist/
+Android/third_party/
+
+# ===== AutoPlayIde 端编译缓存与第三方依赖 =====
+AutoPlayIde/target/
+AutoPlayIde/dist/
+AutoPlayIde/third_party/
+AutoPlayIde/config/ai_config.json
+AutoPlayIde/config/ai_threads.json
+
+# ===== 示例项目打包产物 =====
+examples/*/build/
+
+# ===== IDE / 系统临时文件 =====
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
